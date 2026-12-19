@@ -79,3 +79,5 @@ Thanks to our contributors! 🎉👏
 
 - [Yiqun Xu](https://github.com/yiqun12)
 - [Yutao Li](https://github.com/Yutao-Li-306)
+
+- [Jamos Zhu](https://github.com/CloudTronUSA)
